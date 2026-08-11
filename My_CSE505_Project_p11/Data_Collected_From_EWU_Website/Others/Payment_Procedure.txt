@@ -1,0 +1,38 @@
+# Payment of Tuition Fees
+
+## Modes of Deposit
+Students can deposit tuition and other university fees using any of the following methods:
+- **Cash Deposit:** Over the counter at partner bank branches or bank booths located at the EWU Campus.
+- **Mobile Financial Services & Gateways:** Rocket or DBBL NexusPay.
+- **Internet Banking:** UCB ONE payment gateway.
+
+---
+
+## Approved Banks for Cash Deposits
+All types of fees and charges can be deposited directly by cash using an **Advising Slip** (generated from the Student Portal) or a **Manual Deposit Slip** at any of the following bank branches:
+
+- **United Commercial Bank PLC** *(Any Branch or Booth at EWU Campus)*
+- **Mutual Trust Bank PLC** *(Any Branch or Booth at EWU Campus)*
+- **Bank Asia PLC** *(Any Branch)*
+- **Dutch-Bangla Bank PLC** *(Any Branch)*
+- **BRAC Bank PLC** *(Any Branch)*
+
+---
+
+## Online & Gateway Payment Instructions
+
+### 1. Rocket & DBBL NexusPay Gateway
+All types of fees and charges can be deposited using the DBBL mobile and card payment system:
+
+- **NexusPay App:** Go to `Bill Pay` $\rightarrow$ Select **East West University**.
+- **Rocket Biller ID:** `3220`
+- **Agent Banking Biller ID:** `3220`
+
+### 2. UCB ONE Payment Gateway
+To pay via UCB ONE (App or Web):
+
+1. Log in to the **UCB ONE** App or Web portal.
+2. Navigate to **Payments** $\rightarrow$ **Education**.
+3. Select **East West University (EWU)**.
+4. Enter the required student details.
+5. Complete the transaction using your Bank Account or Card.

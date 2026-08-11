@@ -1,0 +1,703 @@
+[
+  {
+    "id": "qa_001",
+    "source_file": ["anti_bribery_policy.txt"],
+    "question": "What primary national laws and acts govern East West University's Anti-Bribery and Anti-Corruption Policy?",
+    "ground_truth": "The policy ensures compliance with the Penal Code 1860, the Prevention of Corruption Act 1947, the Anti-Corruption Commission Act 2004, the Whistleblower Protection Act 2011, and the Anti-Corruption Commission (Amendment) Bill 2013.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_002",
+    "source_file": ["anti_bribery_policy.txt"],
+    "question": "Are facilitation payments permitted under any special circumstances according to EWU's policy?",
+    "ground_truth": "No. Facilitation payments are illegal and strictly prohibited with no exceptions, regardless of whether such payments are customary in specific locations or contexts.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_003",
+    "source_file": ["anti_bribery_policy.txt"],
+    "question": "What are the specific restrictions regarding giving or receiving gifts involving foreign public officials?",
+    "ground_truth": "Gifts, hospitality, or donations must not be given to or received from foreign public officials (including government representatives, members of public bodies, and politicians) as such actions could be interpreted as attempts to gain undue influence.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_004",
+    "source_file": ["anti_bribery_policy.txt"],
+    "question": "What disciplinary and legal penalties do individuals face if they violate the Anti-Bribery and Anti-Corruption Policy?",
+    "ground_truth": "Violators may face disciplinary actions up to termination of employment, expulsion, or contract termination, and may also be reported to the Anti-Corruption Commission or relevant authorities for prosecution under applicable laws.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_005",
+    "source_file": ["anti_bribery_policy.txt"],
+    "question": "Who serves as the convener of the committee responsible for the Anti-Bribery and Anti-Corruption Policy at East West University?",
+    "ground_truth": "Air Cdre (Retd) Ishfaq Ilahi Choudhury, Treasurer of East West University, serves as the convener of the committee.",
+    "question_type": "single_hop"
+  },
+ {
+    "id": "qa_006",
+    "source_file": ["ai_policy.txt"],
+    "question": "What is the maximum percentage of directly generated GenAI sentences allowed in a report under EWU's AI Policy?",
+    "ground_truth": "A maximum of one percent GenAI generated sentences is allowed in a report, provided there is proper citation to the tools used, date of use, and permission of use.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_007",
+    "source_file": ["ai_policy.txt"],
+    "question": "Is conducting a literature review permitted using AI tools according to the policy?",
+    "ground_truth": "No, using AI tools for a literature review is explicitly prohibited, although literature surveys using AI tools are permitted with proper citation.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_008",
+    "source_file": ["ai_policy.txt"],
+    "question": "Who serves as the Convener of the Artificial Intelligence (AI) Policy Committee at East West University?",
+    "ground_truth": "Professor Dr. Md. Mozammel Huq Azad Khan from the Department of Computer Science and Engineering serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_009",
+    "source_file": ["ai_policy.txt"],
+    "question": "How does EWU treat the unauthorized use or misuse of AI tools by individuals associated with the university?",
+    "ground_truth": "EWU considers the misuse and abuse of AI tools a punishable offense, which will be dealt with under the students' code of conduct, employees' service rule, plagiarism policy, and relevant national and international laws.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_010",
+    "source_file": ["anti_bribery_policy.txt", "ai_policy.txt"],
+    "question": "Which faculty member serves on both the Anti-Bribery and Anti-Corruption Policy Committee and the AI Policy Committee at EWU?",
+    "ground_truth": "Professor Dr. Md. Mozammel Huq Azad Khan from the Department of Computer Science and Engineering serves on both policy committees.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_011",
+    "source_file": ["carbon_emission_policy.txt"],
+    "question": "What core strategies does EWU outline for sustainable transportation to reduce carbon emissions?",
+    "ground_truth": "EWU encourages public transport, cycling, walking, carpooling, and the use of electric/hybrid shuttle services, while also developing EV charging stations on campus.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_012",
+    "source_file": ["carbon_emission_policy.txt"],
+    "question": "How does East West University plan to manage carbon emission monitoring and reporting?",
+    "ground_truth": "EWU will establish a dedicated sustainability committee to assess the carbon footprint, conduct annual carbon footprint assessments, publish sustainability reports, and define measurable carbon reduction targets.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_013",
+    "source_file": ["carbon_emission_policy.txt"],
+    "question": "Who serves as the Convener of the Committee for the Carbon Emission Policy at East West University?",
+    "ground_truth": "Professor Dr. Ahmed Wasif Reza, Dean of the Faculty of Sciences and Engineering and Additional Director of IQAC, serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_014",
+    "source_file": ["carbon_emission_policy.txt"],
+    "question": "What measures are included in EWU's policy to promote green infrastructure and landscaping on campus?",
+    "ground_truth": "Measures include expanding green spaces and tree plantations for carbon sequestration, designing eco-friendly buildings, and utilizing permeable pavements and green roofs to mitigate the urban heat island effect.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_015",
+    "source_file": ["ai_policy.txt", "carbon_emission_policy.txt"],
+    "question": "How do East West University's AI Policy and Carbon Emission Policy encourage student involvement in academic and research activities?",
+    "ground_truth": "The AI Policy allows students to use AI tools for brainstorming, refining research questions, and completing supervised coursework, while the Carbon Emission Policy supports student-led sustainability projects, research on climate change, and climate action clubs.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_016",
+    "source_file": ["disciplinary_policy.txt"],
+    "question": "What is the minimum quorum required to hold a meeting of the Disciplinary Committee at East West University?",
+    "ground_truth": "The presence of 5 (five) members of the Disciplinary Committee constitutes the quorum for a meeting.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_017",
+    "source_file": ["disciplinary_policy.txt"],
+    "question": "How much advance notice is generally given to an accused member before a Disciplinary Committee hearing?",
+    "ground_truth": "The Proctor, on behalf of the Disciplinary Committee, gives the concerned member not less than 7 days' notice in writing regarding the date, time, and place of the hearing along with full descriptions of the charges.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_018",
+    "source_file": ["disciplinary_policy.txt"],
+    "question": "Within how many days must an aggrieved member submit a memorandum of appeal to the Registrar following an order by the Disciplinary Committee?",
+    "ground_truth": "The memorandum of appeal must be submitted to the Registrar within 7 days from the date of receipt of the order.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_019",
+    "source_file": ["disciplinary_policy.txt"],
+    "question": "What percentage of earnings must a member deposit to the university if they earn remuneration from permitted part-time work?",
+    "ground_truth": "If a member works purely part time with the permission of the authority and earns remuneration, they must deposit 10 percent of the earnings to the university.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_020",
+    "source_file": ["disciplinary_policy.txt"],
+    "question": "Who served as the convener of the committee that framed the Disciplinary Policy of East West University?",
+    "ground_truth": "Dr. Anisur Rahman, Proctor & Associate Professor in the Department of Computer Science and Engineering at East West University, served as the convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_021",
+    "source_file": ["Equity_Diversity_and_Inclusion_Policy.txt"],
+    "question": "Which article of the Constitution of the People’s Republic of Bangladesh requires effective measures to remove social and economic inequality between men and women?",
+    "ground_truth": "Article 19 (2) of the Constitution of the People’s Republic of Bangladesh requires effective measures to remove social and economic inequality between men and women.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_022",
+    "source_file": ["Equity_Diversity_and_Inclusion_Policy.txt"],
+    "question": "What is the frequency specified for reviewing the Equity, Diversity, and Inclusion Policy?",
+    "ground_truth": "The policy shall be reviewed bi-annually to ensure its content remains current with best practices, legislation requirements, and the needs of the university community.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_023",
+    "source_file": ["Equity_Diversity_and_Inclusion_Policy.txt"],
+    "question": "What specific actions are planned under Phase 1 (Planning and Development) of the implementation timeline?",
+    "ground_truth": "Phase 1 involves setting up an EDI Task Force to oversee policy development, conducting a baseline study of current practices, and elaborating guidelines and metrics for measuring progress.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_024",
+    "source_file": ["Equity_Diversity_and_Inclusion_Policy.txt"],
+    "question": "Which university office should be contacted for further inquiries regarding the Equity, Diversity, and Inclusion Policy?",
+    "ground_truth": "Inquiries or questions regarding the policy should be directed to the Registrar's Office.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_025",
+    "source_file": ["Equity_Diversity_and_Inclusion_Policy.txt"],
+    "question": "Who serves as the Convener of the Equity, Diversity, and Inclusion Policy Committee at East West University?",
+    "ground_truth": "Professor Dr. Fouzia Mannan from the Department of Sociology serves as the Convener of the committee.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_026",
+    "source_file": ["Grievance_Policy.txt"],
+    "question": "What is the primary national law that serves as the principal legal authority governing EWU's establishment, administration, and grievance framework?",
+    "ground_truth": "The Private Universities Act 2010 serves as the principal legal authority governing the establishment, administration, and regulatory framework of EWU.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_027",
+    "source_file": ["Grievance_Policy.txt"],
+    "question": "Within how many working days must a complainant submit a written appeal to the University Syndicate to challenge a grievance decision?",
+    "ground_truth": "A complainant must submit a written appeal to the University Syndicate within 10 working days of the decision.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_028",
+    "source_file": ["Grievance_Policy.txt"],
+    "question": "Who serves as the Convener and Member Secretary for the Grievance Policy Committee at East West University?",
+    "ground_truth": "Air Cdre (Retd) Ishfaq Ilahi Choudhury (Treasurer) serves as the Convener, and Md. Jahangir Alam Khan (Chief, HR and Logistics) serves as the Member Secretary.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_029",
+    "source_file": ["anti_bribery_policy.txt", "Grievance_Policy.txt"],
+    "question": "Which administrative official serves as the Convener for both the Anti-Bribery and Anti-Corruption Policy Committee and the Grievance Policy Committee at EWU?",
+    "ground_truth": "Air Cdre (Retd) Ishfaq Ilahi Choudhury, Treasurer of East West University, serves as the Convener for both policy committees.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_030",
+    "source_file": ["ai_policy.txt", "Grievance_Policy.txt"],
+    "question": "According to the Grievance Policy, which legal guidelines apply to personal or social grievances involving gender sensitivity, and how does this connect to the scope of EWU's AI Policy?",
+    "ground_truth": "The Grievance Policy applies the Bangladesh High Court's 2009 Guidelines (adopted in EWU's Sexual Harassment Elimination and Prevention Policy) to gender sensitivity issues. This connects to the AI Policy's prohibition on using GenAI tools to create content that defames or harasses any person or violates national/international laws.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_031",
+    "source_file": ["Outreach_Projects_Policy.txt"],
+    "question": "What is the minimum credit requirement and total active service hours a student must complete for the community service program under EWU's Outreach Projects Policy?",
+    "ground_truth": "Undergraduate students must complete at least 80 credits prior to enrollment and perform 80 hours of active community service within the semester of enrollment to meet the graduation requirement.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_032",
+    "source_file": ["Outreach_Projects_Policy.txt"],
+    "question": "What is the name of the administrative wing proposed to handle student registration and partner organization networking for outreach projects at EWU?",
+    "ground_truth": "The administrative wing is designated to be named the 'Community Information Service Centre'.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_033",
+    "source_file": ["Outreach_Projects_Policy.txt"],
+    "question": "Who serves as the Convener of the Outreach Projects Policy Committee at East West University?",
+    "ground_truth": "Professor Dr. Mobarak Hossain Khan from the Department of Social Relations serves as the Convener of the committee.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_034",
+    "source_file": ["ai_policy.txt", "Outreach_Projects_Policy.txt"],
+    "question": "Which faculty member serves as a committee member for both the Artificial Intelligence (AI) Policy and the Outreach Projects Policy at EWU?",
+    "ground_truth": "Professor Dr. Dilara Begum from the Department of Information Studies serves as a committee member on both policy committees.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_035",
+    "source_file": ["Carbon_Emission_Policy.txt", "Outreach_Projects_Policy.txt"],
+    "question": "How do student-led environmental initiatives described in the Outreach Projects Policy align with the waste management and sustainability goals of the Carbon Emission Policy?",
+    "ground_truth": "The Outreach Projects Policy encourages students to participate in environmental protection tasks like tree planting, lake/beach cleanups, waste recycling, and community gardening. These directly support the Carbon Emission Policy's objectives of zero-waste recycling, expanding campus green spaces/tree plantations for carbon sequestration, and active student engagement in climate action.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_036",
+    "source_file": ["Plagiarism_Policy.txt"],
+    "question": "What are the acceptable similarity index thresholds for undergraduate and graduate student academic work at EWU, excluding abstracts and references?",
+    "ground_truth": "The acceptable similarity index is up to 20% for undergraduate students and up to 15% for graduate students, excluding abstracts and references.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_037",
+    "source_file": ["Plagiarism_Policy.txt"],
+    "question": "Within how many days must a written appeal be submitted to the EWU Plagiarism Policy Committee following a decision?",
+    "ground_truth": "Appeals must be submitted in writing to the EWU Plagiarism Policy Committee within 14 days of the decision.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_038",
+    "source_file": ["Plagiarism_Policy.txt"],
+    "question": "Who serves as the Convener of the Plagiarism Policy Committee at East West University?",
+    "ground_truth": "Professor Dr. Muhammed Shahriar Haque, Executive Director of CRT at East West University, serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_039",
+    "source_file": ["ai_policy.txt", "Plagiarism_Policy.txt"],
+    "question": "How do EWU's AI Policy and Plagiarism Policy treat the unauthorized or unacknowledged use of content generated by AI tools?",
+    "ground_truth": "The AI Policy strictly limits directly generated GenAI text to 1% with proper citations and considers misuse a punishable offense. The Plagiarism Policy treats presenting unacknowledged words or ideas as plagiarism, subjecting violators to disciplinary actions ranging from warnings to academic penalties or dismissal under university rules.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_040",
+    "source_file": ["Carbon_Emission_Policy.txt", "Plagiarism_Policy.txt"],
+    "question": "Which faculty member serves as the Dean of the Faculty of Sciences and Engineering in the committee listings for both the Carbon Emission Policy and the Plagiarism Policy?",
+    "ground_truth": "In the Carbon Emission Policy committee, Professor Dr. Ahmed Wasif Reza is listed as the Dean of the Faculty of Sciences and Engineering, whereas in the Plagiarism Policy committee, Professor Dr. M. Ruhul Amin is listed as the Dean of the Faculty of Sciences and Engineering.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_041",
+    "source_file": ["Social_and_Environmental_Training_Policy.txt"],
+    "question": "What entity oversees the implementation, monitoring, and evaluation of social and environmental training programs at EWU?",
+    "ground_truth": "The Social and Environmental Training Unit (SETU), established under the IQAC, oversees the implementation, monitoring, and evaluation of training programs.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_042",
+    "source_file": ["Social_and_Environmental_Training_Policy.txt"],
+    "question": "What are the mandatory participation requirements for students and faculty under the Social and Environmental Training Policy?",
+    "ground_truth": "Students and faculty must participate in at least two training programs annually for a total of 4 hours organized by each department, and graduation requires a certificate of social or environmental project participation.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_043",
+    "source_file": ["Social_and_Environmental_Training_Policy.txt"],
+    "question": "Who serves as the Convener of the Social and Environmental Training Policy Committee at East West University?",
+    "ground_truth": "Professor Dr. Mohammad Ashik Mosaddik, Pro-Vice Chancellor of East West University, serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_044",
+    "source_file": ["Carbon_Emission_Policy.txt", "Social_and_Environmental_Training_Policy.txt"],
+    "question": "How do the green campus objectives in the Social and Environmental Training Policy align with the strategies in the Carbon Emission Policy?",
+    "ground_truth": "Both policies focus on transitioning to renewable energy, implementing waste management (recycling and plastic reduction/elimination), and enhancing green infrastructure/biodiversity through tree plantation drives and water conservation.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_045",
+    "source_file": ["Plagiarism_Policy.txt", "Social_and_Environmental_Training_Policy.txt"],
+    "question": "Which Deans serve as committee members on both the Plagiarism Policy Committee and the Social and Environmental Training Policy Committee?",
+    "ground_truth": "Professor Dr. M. Ruhul Amin (Dean, Faculty of Sciences and Engineering), Professor Dr. Anup Chowdhury (Dean, Faculty of Business and Economics), and Professor Dr. Farzana Akhter (Dean, Faculty of Liberal Arts and Social Sciences) serve on both committees.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_046",
+    "source_file": ["Sustainability_Climate_Action_Policy.txt"],
+    "question": "What specific operational strategies are outlined for reducing paper use on campus under the Sustainability Climate Action Policy?",
+    "ground_truth": "EWU plans to reduce paper use by adopting a Learning Management System (LMS) for classes, discouraging unnecessary printing, implementing ERP operating systems for office operations, and creating digital archives for thesis submissions.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_047",
+    "source_file": ["Sustainability_Climate_Action_Policy.txt"],
+    "question": "What waste management measures must be taken before dispensing wastewater into the Dhaka North City Corporation drain?",
+    "ground_truth": "The university must install a Sewage Treatment Plant (STP) before dispensing wastewater into the wastewater drain of Dhaka North City Corporation.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_048",
+    "source_file": ["Sustainability_Climate_Action_Policy.txt"],
+    "question": "Who serves as the Convener of the Committee for the Sustainability Climate Action Policy at East West University?",
+    "ground_truth": "Dr. Biva Arani Mallik, Associate Professor in the Department of Economics, serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_049",
+    "source_file": ["anti_bribery_policy.txt", "Grievance_Policy.txt", "Sustainability_Climate_Action_Policy.txt"],
+    "question": "Which administrative official serves on the policy committees for the Anti-Bribery Policy, Grievance Policy, and Sustainability Climate Action Policy?",
+    "ground_truth": "Air Cdre (Retd) Ishfaq Ilahi Choudhury, Treasurer of East West University, serves on all three policy committees (acting as Convener for the Anti-Bribery and Grievance committees, and as a Member for the Sustainability Climate Action committee).",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_050",
+    "source_file": ["Carbon_Emission_Policy.txt", "Sustainability_Climate_Action_Policy.txt"],
+    "question": "In what ways do the water efficiency strategies in the Sustainability Climate Action Policy expand upon the water conservation measures outlined in the Carbon Emission Policy?",
+    "ground_truth": "While both policies mandate rainwater harvesting and water recycling (such as using treated wastewater for gardening), the Sustainability Climate Action Policy further details installing automated sensory water dispensers, regularly monitoring water dispensing points to ensure zero leaks, and utilizing recycled water specifically for car washing.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_051",
+    "source_file": ["Sustainable_Investment_Policy.txt"],
+    "question": "What specific types of financial assets or institutions are explicitly prohibited from EWU investments under the Sustainable Investment Policy?",
+    "ground_truth": "EWU strictly prohibits investing in Fixed Deposit Receipts (FDR) with commercial banks having poor credit ratings, FDRs with non-banking financial institutions (NBFIs), and investments in the stock market due to its volatile nature.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_052",
+    "source_file": ["Sustainable_Investment_Policy.txt"],
+    "question": "What is the maximum investment exposure percentage allowed with a single bank according to EWU's investment guidelines?",
+    "ground_truth": "Investment exposure with a single bank shall not exceed 30% of overall investment.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_053",
+    "source_file": ["Sustainable_Investment_Policy.txt"],
+    "question": "Who serves as the Convener of the Committee for the Sustainable Investment Policy at East West University?",
+    "ground_truth": "Professor Dr. Tanbir Ahmed Chowdhury from the Department of Business Administration serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_054",
+    "source_file": ["Sustainability_Climate_Action_Policy.txt", "Sustainable_Investment_Policy.txt"],
+    "question": "How do the procurement and investment principles in the Sustainable Investment Policy and the Sustainability Climate Action Policy align regarding institutional ethics and sustainability?",
+    "ground_truth": "Both policies mandate that university operations prioritize ESG factors by excluding or avoiding affiliations with organizations and suppliers that cause environmental/social harm, while actively favoring entities that demonstrate commitment to ethical standards, human rights, and sustainable practices.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_055",
+    "source_file": ["Carbon_Emission_Policy.txt", "Plagiarism_Policy.txt", "Social_and_Environmental_Training_Policy.txt", "Sustainable_Investment_Policy.txt"],
+    "question": "Which faculty members serve on the committees for both the Sustainable Investment Policy and the Plagiarism Policy?",
+    "ground_truth": "Professor Dr. Anup Chowdhury (Dean, Faculty of Business and Economics) and Professor Dr. Ahmed Wasif Reza serve across these policy committees (Professor Dr. Anup Chowdhury is on both the Sustainable Investment and Plagiarism policy committees).",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_056",
+    "source_file": ["Sustainable_Procurement_Policy.txt"],
+    "question": "What primary operational manual governs East West University's Sustainable Procurement Policy?",
+    "ground_truth": "The policy is governed by the East West University Procurement Manual 2021 (EWUPM 2021).",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_057",
+    "source_file": ["Sustainable_Procurement_Policy.txt"],
+    "question": "Which public acts and rules are referenced to settle procurement issues if the provisions in EWUPM 2021 are not adequate?",
+    "ground_truth": "Such cases are settled as per the rules stated in The Public Procurement Act 2006 and The Public Procurement Rules 2008 and their subsequent amendments.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_058",
+    "source_file": ["Sustainable_Procurement_Policy.txt"],
+    "question": "Who serves as the Convener of the Committee for the Sustainable Procurement / Purchasing Policy at East West University?",
+    "ground_truth": "Md. Jahangir Alam Khan, Chief of HR & Logistics at East West University, serves as the Convener.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_059",
+    "source_file": ["Sustainable_Investment_Policy.txt", "Sustainable_Procurement_Policy.txt"],
+    "question": "Which university officials serve on both the Sustainable Investment Policy Committee and the Sustainable Procurement Policy Committee?",
+    "ground_truth": "Md. Touhidul Islam, FCA (Director of Finance) serves on both committees. Additionally, Air Cdre (Retd) Ishfaq Ilahi Choudhury (Treasurer) is involved in both policies' governance and approval structures (serving as a member of the Procurement committee and responsible for investment proposals under the Investment policy).",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_060",
+    "source_file": ["Sustainability_Climate_Action_Policy.txt", "Sustainable_Procurement_Policy.txt"],
+    "question": "How do the sustainable purchasing principles in Section 7 of the Sustainability Climate Action Policy align with Section 3 of the Sustainable Procurement Policy?",
+    "ground_truth": "Both policies align by prioritizing environmentally sustainable and ethically sourced products, favoring vendors offering energy-efficient equipment and renewable materials, encouraging the purchase of locally sourced goods to reduce transportation emissions, and emphasizing waste reduction through minimal packaging and reusable/recyclable materials.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_061",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "What percentage of enrolled students are private universities required to support with scholarships according to the Private University Act 2010, and what portion is reserved for wards of freedom fighters?",
+    "ground_truth": "Private universities are required to provide scholarships to 6 percent of their enrolled students, of which 3 percent is reserved for the wards of freedom fighters.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_062",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "What are the specific grant amounts provided to an awardee of the EWU District Scholarship for monthly living costs and semester educational equipment?",
+    "ground_truth": "The District Scholarship awardee receives Taka 8,000 per month for food and lodging, and Taka 2,000 per semester for purchasing books and educational equipment.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_063",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "What credit registration rules apply to B.Pharm and LL.B students compared to other undergraduate programs to maintain entry-level merit scholarships?",
+    "ground_truth": "B.Pharm and LL.B students must register for at least 4 courses (12 credits) per semester, whereas other undergraduate students must register for at least 3 courses (9 credits) per semester.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_064",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "What is the tuition fee reduction offered to international students across EWU's undergraduate and graduate programs?",
+    "ground_truth": "EWU offers an exclusive 50% tuition fee reduction for international students across all undergraduate and graduate academic programs.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_065",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "Under what condition does a student who retakes a course become ineligible for EWU scholarships or financial assistance?",
+    "ground_truth": "Students who avail the advantage of retaking any course at any time are not eligible for any scholarship.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_066",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "How much annual funding is allocated for scholarships and financial assistance at EWU, and what percentage of total earnings is distributed among regular students?",
+    "ground_truth": "EWU allocates a total annual funding of 11 Crores for scholarships and financial assistance, distributing around 9% of its total earnings among 20% or more of its regular students.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_067",
+    "source_file": ["scholarships_policy.txt"],
+    "question": "What are the CGPA and credit requirements for graduate students applying for General Financial Assistance at EWU?",
+    "ground_truth": "Graduate students must have completed at least 6 credits in the immediate past semester and maintain a minimum CGPA requirement of 2.80.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_068",
+    "source_file": ["Plagiarism_Policy.txt", "scholarships_policy.txt"],
+    "question": "How do academic disciplinary violations regarding plagiarism affect a student's eligibility for ongoing scholarships and financial assistance at EWU?",
+    "ground_truth": "Scholarships such as entry-level merit, District, and Medha Lalon/Dean's List require strict compliance with the University Code of Conduct and zero disciplinary violations; plagiarism offenses lead to disciplinary actions (such as failing grades or suspension) which render the student ineligible for scholarship continuation.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_069",
+    "source_file": ["ai_policy.txt", "scholarships_policy.txt"],
+    "question": "If an undergraduate student is penalised under EWU's AI Policy for unapproved GenAI usage, what is the direct impact on their merit scholarship status?",
+    "ground_truth": "All EWU merit scholarships mandate strict adherence to the University's Code of Conduct; an AI policy violation is treated as a punishable offense under student conduct rules, leading to disciplinary penalties that disqualify the student from scholarship maintenance.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_070",
+    "source_file": ["anti_bribery_policy.txt", "scholarships_policy.txt"],
+    "question": "How do EWU's rules regarding employee financial assistance interrelate with the Anti-Bribery and Anti-Corruption Policy regarding institutional benefits?",
+    "ground_truth": "While EWU provides structured institutional benefits like a 50% tuition fee waiver for active employees and one child under official criteria, the Anti-Bribery Policy strictly prohibits any unauthorized financial inducements, personal gains, or corruption, ensuring that financial aid is administered strictly through standard transparent channels.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_071",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt"],
+    "question": "What is the total number of members in the EWU Sexual Harassment Complaint Committee, and what are the mandatory external representation requirements?",
+    "ground_truth": "The Committee consists of 7 members. It must include one representative from the University Grants Commission (UGC) of Bangladesh and one representative from an organization working on gender issues and sexual abuse (such as BNWLA).",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_072",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt"],
+    "question": "Where is the designated physical Complaint Box located at East West University for lodging sexual harassment complaints?",
+    "ground_truth": "The designated Complaint Box is located on the 4th floor open lounge of the Administrative Block at EWU.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_073",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt"],
+    "question": "What is the standard timeline for filing a complaint after an incident, and within how many working days must the investigation report be submitted to the EWU Syndicate?",
+    "ground_truth": "Complaints must be lodged within 30 working days of the occurrence, and the investigation report with recommendations must be submitted to the EWU Syndicate within 30 working days (which may be extended up to 60 days if necessary).",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_074",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt"],
+    "question": "Who currently serves as the Convener and Member Secretary of the EWU Sexual Harassment Complaint Committee?",
+    "ground_truth": "Prof. Dr. Fouzia Mannan (Chairperson, Department of Sociology) serves as the Convener, and Dr. Rumana Afroze (Associate Professor, Department of Business Administration) serves as the Member Secretary.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_075",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt"],
+    "question": "What interim measures are taken against an accused faculty member or student while a sexual harassment investigation is in progress?",
+    "ground_truth": "During the investigation, an accused faculty member is suspended from all official responsibilities, and an accused student is suspended from all academic activities.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_076",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "If a student receiving a 100% Merit Scholarship is found guilty of sexual harassment under EWU's policy, how does the resulting disciplinary action impact their scholarship eligibility?",
+    "ground_truth": "Under the Sexual Harassment Policy, a student found guilty faces penalties ranging from warnings and rustication to permanent expulsion; since maintaining a Merit Scholarship strictly requires abiding by the University Code of Conduct and having zero disciplinary violations, any formal disciplinary sanction results in the loss and cancellation of the scholarship.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_077",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "How do the committee role and executive responsibilities of Prof. Dr. Farzana Akhter compare between sexual harassment prevention and academic financial aid governance at East West University?",
+    "ground_truth": "Prof. Dr. Farzana Akhter, Dean of the Faculty of Liberal Arts and Social Sciences, serves as a member of the Sexual Harassment Complaint Committee to oversee anti-harassment investigations, while in academic policy, her faculty domain encompasses degree programs whose top admission test scorers and high achievers receive EWU merit scholarships.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_078",
+    "source_file": ["Sexual_Harassment_Elimination_and_Prevention_Policy.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "What institutional mechanisms are established in both the Sexual Harassment Policy and the Scholarships Policy regarding external oversight and national regulatory compliance in Bangladesh?",
+    "ground_truth": "The Sexual Harassment Policy incorporates UGC policy recommendations, requires a UGC representative on its complaint committee, and submits annual reports to the UGC; similarly, the Scholarships Policy directly aligns with the Private University Act 2010 by allocating mandatory scholarship quotas for freedom fighters' wards and meritorious students from less well-to-do families.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_079",
+    "source_file": ["Grades_Rules_and_Regulations.txt"],
+    "question": "What security deposit is charged for the re-scrutiny of a final examination script, and under what condition is this fee refunded?",
+    "ground_truth": "A security deposit of Tk. 200 is charged per script. The amount is refunded if it is found that the error or omission was made by the faculty member concerned.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_080",
+    "source_file": ["Grades_Rules_and_Regulations.txt"],
+    "question": "Within what time frame must an Incomplete ('I') grade be resolved before it automatically converts to an 'F' grade?",
+    "ground_truth": "The student must make up the requirements within one week of the commencement of the next semester, otherwise the 'I' grade automatically converts to an 'F'.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_081",
+    "source_file": ["Grades_Rules_and_Regulations.txt"],
+    "question": "What is the CGPA probation threshold for undergraduate students at EWU, and what CGPA level results in automatic academic dismissal after two semesters?",
+    "ground_truth": "Undergraduate students with a CGPA between 1.00 and 2.25 are placed on probation. If their CGPA falls below 1.00 after the first two or any subsequent semesters, they are automatically dismissed.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_082",
+    "source_file": ["Grades_Rules_and_Regulations.txt"],
+    "question": "How many times can a student retake a course with a passing grade versus a course with an 'F' grade under EWU's Retake Policy?",
+    "ground_truth": "A student can retake a course with a passing grade only once. However, a course with an 'F' grade may be retaken any number of times to pass within the time limit allowed for graduation.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_083",
+    "source_file": ["Grades_Rules_and_Regulations.txt"],
+    "question": "What deferment fee is charged to a newly admitted student requesting a leave of absence for their first semester, and who approves this leave?",
+    "ground_truth": "A deferment fee of Tk. 3,000 is charged, and the leave of absence for the first semester is granted by the Pro-Vice Chancellor.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_084",
+    "source_file": ["Grades_Rules_and_Regulations.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "How does exercising the Retake Policy affect a student's eligibility for academic distinctions versus their eligibility for merit scholarships?",
+    "ground_truth": "Under the Grades and Rules regulations, a student who uses the Retake Policy becomes ineligible for Gold Medals, Awards, or Distinctions. Similarly, under the Scholarships Policy, students availing course retakes are strictly ineligible for any scholarship or financial assistance.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_085",
+    "source_file": ["Grades_Rules_and_Regulations.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "What is the minimum CGPA required for an undergraduate student to maintain good academic standing and avoid probation under academic rules, compared to the minimum CGPA required to qualify for General Financial Assistance?",
+    "ground_truth": "Under academic regulations, an undergraduate student must maintain a minimum CGPA of 2.25 to stay in good standing and avoid probation. For General Financial Assistance, undergraduate students admitted up to Fall 2025 require a minimum CGPA of 2.60, while those admitted from Spring 2026 onward require a minimum CGPA of 2.70.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_086",
+    "source_file": ["Grades_Rules_and_Regulations.txt", "EWU_Sexual_Harassment_Policy.txt"],
+    "question": "How do academic penalties for cheating under the Grades, Rules and Regulations compare with disciplinary penalties enforced for academic misbehavior under the EWU Sexual Harassment Elimination and Prevention Policy?",
+    "ground_truth": "Under academic regulations, cheating carries a zero-tolerance policy where faculty report offenses to the Dean for disciplinary action. Under the Sexual Harassment Policy, academic misbehavior or harassment leads to immediate interim suspension from academic activities, with permanent penalties including written warnings, rustication, and permanent expulsion.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_087",
+    "source_file": ["Student_Ecosystem.txt"],
+    "question": "How does the Students' Welfare Department at East West University structure student clubs to function as a student union?",
+    "ground_truth": "The Students' Welfare Department uses an integrated framework where 18 active student clubs collectively function as a unified student union under faculty guidance, allowing student leaders to channel student voices, express grievances, and propose policy changes through regular meetings.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_088",
+    "source_file": ["Student_Ecosystem.txt"],
+    "question": "How are Executive Committee members chosen for student clubs at East West University, and how many members typically make up each committee?",
+    "ground_truth": "Executive Committee members are elected annually through a transparent and democratic voting process within each club's student body, typically consisting of four to five executive members per club.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_089",
+    "source_file": ["Student_Ecosystem.txt"],
+    "question": "What primary services does the Career Counseling Center (CCC) provide to facilitate career readiness and job placements for EWU students?",
+    "ground_truth": "The CCC liaises with prospective employers to arrange internships and job placements, while hosting on-campus job fairs, corporate presentations, and workshops on formal writing, etiquette, grooming, interview techniques, and corporate networking.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_090",
+    "source_file": ["Student_Ecosystem.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "How do extracurricular contributions in student clubs intersect with the maintenance requirements for EWU scholarships and financial aid?",
+    "ground_truth": "While student club activities develop leadership skills and community engagement within the student ecosystem, scholarship maintenance strictly requires maintaining specific academic CGPA thresholds, fulfilling minimum credit loads each semester, and maintaining an exemplary record with zero disciplinary or Code of Conduct violations.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_091",
+    "source_file": ["Student_Ecosystem.txt", "EWU_Sexual_Harassment_Policy.txt"],
+    "question": "How do student club activities and events fall under the geographical and administrative jurisdiction of the EWU Sexual Harassment Elimination and Prevention Policy?",
+    "ground_truth": "The EWU Sexual Harassment Policy extends its scope to all campus premises, university-related activities, and cyberspace; therefore, any club event, study tour, competition, or workshop organized under the Students' Welfare Department falls strictly under the policy's jurisdiction to ensure a safe environment.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_092",
+    "source_file": ["Student_Ethics_and_Academic_Discipline.txt"],
+    "question": "What is the minimum percentage of lectures, tutorials, and practical classes a student must attend to fulfill the attendance requirement at EWU?",
+    "ground_truth": "Students are required to attend a reasonable portion of not less than 70%–80% of lectures, tutorials, and practical classes.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_093",
+    "source_file": ["Student_Ethics_and_Academic_Discipline.txt"],
+    "question": "To whom should any act of indiscipline, offense, or grievance committed by a student be reported in writing?",
+    "ground_truth": "Any act of indiscipline, offense, or grievance should be reported in writing to the Proctor of EWU.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_094",
+    "source_file": ["Student_Ethics_and_Academic_Discipline.txt"],
+    "question": "What four penalties or sanctions may be imposed on a student for violating EWU's Code of Conduct?",
+    "ground_truth": "The penalties and sanctions include: a warning in the form of written or verbal notice, cancellation of the examination and/or an assignment, expulsion for one or more semesters, and expulsion from the university.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_095",
+    "source_file": ["Student_Ethics_and_Academic_Discipline.txt", "EWU_Sexual_Harassment_Policy.txt"],
+    "question": "How is sexual harassment categorized under EWU's Student Ethics and Academic Discipline code, and what specialized body handles its investigation compared to general disciplinary offenses?",
+    "ground_truth": "Under the Student Ethics code, sexual harassment is categorized as a Social Misconduct violation. While general disciplinary offenses are reported to the Proctor and investigated by the Discipline Committee, sexual harassment allegations are investigated by the specialized EWU Sexual Harassment Complaint Committee, which submits recommendations directly to the EWU Syndicate.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_096",
+    "source_file": ["Student_Ethics_and_Academic_Discipline.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "How does a disciplinary penalty imposed under the Student Ethics code impact a student's record and their ongoing eligibility for the Medha Lalon or Dean's List scholarships?",
+    "ground_truth": "Any disciplinary penalty imposed on a student is reflected in their Academic Transcripts/documents. Because continuation of scholarships such as the Medha Lalon and Dean's List explicitly requires zero disciplinary violations and full adherence to the University's Code of Conduct, any recorded disciplinary penalty renders the student ineligible for ongoing scholarship benefits.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_097",
+    "source_file": ["Payment_of_Tuition_Fees.txt"],
+    "question": "What are the three approved digital payment platforms or gateways for paying tuition fees online at East West University?",
+    "ground_truth": "The approved digital payment platforms/gateways are Rocket, DBBL NexusPay, and the UCB ONE payment gateway.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_098",
+    "source_file": ["Payment_of_Tuition_Fees.txt"],
+    "question": "What is the specific Rocket Biller ID for East West University, and which five approved banks accept cash tuition fee deposits?",
+    "ground_truth": "The Rocket Biller ID is 3220. The five approved banks accepting cash deposits are United Commercial Bank PLC, Mutual Trust Bank PLC, Bank Asia PLC, Dutch-Bangla Bank PLC, and BRAC Bank PLC.",
+    "question_type": "single_hop"
+  },
+  {
+    "id": "qa_099",
+    "source_file": ["Payment_of_Tuition_Fees.txt", "Grades_Rules_and_Regulations.txt"],
+    "question": "What documents or slips are required to deposit fees for retaking a course by cash versus submitting a re-scrutiny fee?",
+    "ground_truth": "Cash tuition deposits for course retakes require an Advising Slip generated from the Student Portal or a Manual Deposit Slip at approved bank branches, whereas re-scrutiny requests require paying a specific security deposit of Tk. 200 per script.",
+    "question_type": "multi_hop"
+  },
+  {
+    "id": "qa_100",
+    "source_file": ["Payment_of_Tuition_Fees.txt", "Scholarships_and_Financial_Assistance.txt"],
+    "question": "How do fee payment methods apply to international students who receive EWU's tuition fee reduction?",
+    "ground_truth": "International students receiving EWU's exclusive 50% tuition fee reduction can pay their remaining tuition and university fees through cash deposits at partner banks, mobile financial services (Rocket/NexusPay), or internet banking (UCB ONE).",
+    "question_type": "multi_hop"
+  }
+
+]
